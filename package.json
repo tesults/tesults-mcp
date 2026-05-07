@@ -1,0 +1,29 @@
+{
+  "name": "tesults-mcp",
+  "version": "1.0.0",
+  "description": "Tesults MCP server - connect AI agents to your test results, insights, and targets",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "tesults-mcp": "index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^4.4.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "tesults",
+    "mcp",
+    "model-context-protocol",
+    "testing",
+    "ai",
+    "test-results"
+  ],
+  "license": "MIT"
+}
