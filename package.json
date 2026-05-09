@@ -1,9 +1,14 @@
 {
   "name": "tesults-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Tesults MCP server - connect AI agents to your test results, insights, and targets",
   "type": "module",
   "main": "index.js",
+  "mcpName": "io.github.tesults/tesults-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tesults/tesults-mcp.git"
+  },
   "bin": {
     "tesults-mcp": "index.js"
   },
