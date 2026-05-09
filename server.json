@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tesults/tesults-mcp",
+  "description": "Tesults MCP server - connect AI agents to your test results, insights, and targets",
+  "repository": {
+    "url": "https://github.com/tesults/tesults-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "tesults-mcp",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "Tesults API token - obtain from your Tesults project configuration",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true,
+          "name": "TESULTS_API_TOKEN"
+        }
+      ]
+    }
+  ]
+}
