@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tesults/tesults-mcp",
-  "description": "Tesults MCP server - connect AI agents to your test results, insights, and targets",
+  "description": "Ask your AI agent why your tests are failing. Instant analysis on failures and regressions.",
   "repository": {
     "url": "https://github.com/tesults/tesults-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "packages": [
     {
       "registryType": "npm",
