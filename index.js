@@ -89,7 +89,7 @@ function respond(result) {
     return { ...(isError ? { isError: true } : {}), content: [{ type: 'text', text: JSON.stringify(result, null, 2) }] };
 }
 
-const server = new McpServer({ name: 'tesults-mcp', version: '1.0.0' });
+const server = new McpServer({ name: 'tesults-mcp', version: '1.1.0' });
 
 function registerTool(name, config, handler) {
     const readOnly = REPORTING_TOOLS.has(name);
